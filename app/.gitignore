@@ -1,0 +1,17 @@
+node_modules/
+.bundle/
+.gradle/
+local.properties
+*.keystore
+!debug.keystore
+android/.gradle
+android/app/build
+android/build
+ios/build
+ios/Pods
+ios/*.xcworkspace
+ios/*.xcuserdata
+*.log
+.env
+.DS_Store
+Thumbs.db
